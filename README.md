@@ -55,6 +55,7 @@ Organized by: NexTech Skills
 
 - [GitHub](https://github.com/umaisyaqoob)
 - [LinkedIn](https://www.linkedin.com/in/muhammad-umais) <!-- Add your LinkedIn URL here -->
+- [Email](mailto:umaisyaqoob333@gmail.com)
 
 ---
 
